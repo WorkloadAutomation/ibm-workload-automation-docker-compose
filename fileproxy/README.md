@@ -12,6 +12,7 @@ Docker adoption ensures standardization of your workload scheduling environment 
 
 
 ## Supported tags
+- 10.2.9.00.20261203
 - 10.2.8.00.20260727
 - 10.2.7.00.20260424.amd64
 - 10.2.6.00.20251212
@@ -44,7 +45,7 @@ You can access the Workload Automation FileProxy container image from the Entitl
 	
  The image is as follows:
 
-* cp.icr.io/cp/ibm-workload-automation-fileproxy:10.2.4.00.20250423
+* cp.icr.io/cp/ibm-workload-automation-fileproxy:10.2.9.00.20261203
 
 ### From IBM Fix Central
 If you are accessing the images from IBM Fix Central, use the following command to upload the image to your local Docker environment:
@@ -81,7 +82,7 @@ To start the container from the command-line, launch the following command by ad
         -d -e SSL_PASSWORD=<your_certificate_password> \
         -e LICENSE=ACCEPT \
         -v <path_on_host_containing_certs>:/opt/wautils/certs \
-        ibm-workload-automation-fileproxy:10.2.8.00.<release_date>
+        ibm-workload-automation-fileproxy:10.2.9.00.<release_date>
 > **Note:** The name of the image has to be the same as the one you loaded on your local workstation when you launched the docker load command.
 > **Note:** After launching the docker load command, you can see the name of the loaded image that should be defined either in the *docker run* command or in the *docker-compose.yml* file to start the container. For further information, see the Configuration Variables section.
 ### Installing with .PEM certificates

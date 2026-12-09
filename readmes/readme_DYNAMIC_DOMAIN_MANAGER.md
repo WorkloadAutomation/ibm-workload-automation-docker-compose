@@ -14,6 +14,7 @@ Docker adoption ensures standardization of your workload scheduling environment 
 
 
 ## Supported tags
+- 10.2.9.00.20261203
 - 10.2.8.00.20260727
 
  
@@ -37,7 +38,7 @@ You can access the Dynamic domain manager container image from the Entitled Regi
 
  The image is as follows:
 
-* cp.icr.io/cp/ibm-workload-automation-server:10.2.8.00.20260727
+* cp.icr.io/cp/ibm-workload-automation-server:10.2.9.00.20261203
 
 
 ### From IBM Fix Central
@@ -52,7 +53,7 @@ If you are accessing the images from IBM Fix Central, use the following command 
 
 
 
-Before you deploy IBM Workload Automation components on Linux on Z, see  [Deploying Docker compose on Linux on Z](https://www.ibm.com/docs/en/workload-automation/10.2.8?topic=compose-deploying-docker-linux-z)
+Before you deploy IBM Workload Automation components on Linux on Z, see  [Deploying Docker compose on Linux on Z](https://www.ibm.com/docs/en/workload-automation/10.2.9?topic=compose-deploying-docker-linux-z)
 
 
 ## Getting Started
@@ -228,7 +229,7 @@ Consider the following example:
 
 For more information, see: 
 
-[Running batch reports from the command line interface](https://www.ibm.com/docs/en/workload-automation/10.2.8?topic=reports-running-batch-from-command-line-interface)
+[Running batch reports from the command line interface](https://www.ibm.com/docs/en/workload-automation/10.2.9?topic=reports-running-batch-from-command-line-interface)
 
 ## Supported Docker versions
 This image is officially supported on Docker version 19.xx.xx, or later.
@@ -250,7 +251,7 @@ On amd64 and Linux on Z platforms.
 For information about troubleshooting processes, refer to the Workload Automation Server readme.
 
 ## Additional Information
-For additional information about how to use the IBM Workload Automation, see the [online](https://www.ibm.com/docs/en/workload-automation/10.2.8) documentation. For technical issues, search for Workload Scheduler or Workload Automation on [StackOverflow](http://stackoverflow.com/search?q=workload+scheduler).
+For additional information about how to use the IBM Workload Automation, see the [online](https://www.ibm.com/docs/en/workload-automation/10.2.9) documentation. For technical issues, search for Workload Scheduler or Workload Automation on [StackOverflow](http://stackoverflow.com/search?q=workload+scheduler).
 
 
 ## License
