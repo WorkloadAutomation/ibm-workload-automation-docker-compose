@@ -27,9 +27,9 @@ You can access the IBM Workload Automation container images from the Entitled Re
 
  The images are as follows:
 
-* cp.icr.io/cp/ibm-workload-automation-agent-dynamic: 10.2.9.00.20261203
-* cp.icr.io/cp/ibm-workload-automation-server: 10.2.9.00.20261203
-* cp.icr.io/cp/ibm-workload-automation-console: 10.2.9.00.20261203
+* cp.icr.io/cp/ibm-workload-automation-agent-dynamic: 10.2.9.00.20261204
+* cp.icr.io/cp/ibm-workload-automation-server: 10.2.9.00.20261204
+* cp.icr.io/cp/ibm-workload-automation-console: 10.2.9.00.20261204
 
 ## Other supported tags
 * 10.2.8.00.20260727

@@ -14,7 +14,7 @@ Docker adoption ensures standardization of your workload scheduling environment 
 
 
 ## Supported tags
-- 10.2.9.00.20261203
+- 10.2.9.00.20261204
 - 10.2.8.00.20260727
 - 10.2.7.00.20260424.amd64
 - 10.2.6.00.20251212
