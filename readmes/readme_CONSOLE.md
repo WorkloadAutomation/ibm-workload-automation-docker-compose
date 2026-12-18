@@ -55,7 +55,7 @@ You can access the Console container image from the Entitled Registry:
 
  The image is as follows:
 
-* cp.icr.io/cp/ibm-workload-automation-console:10.2.9.00.20261203
+* cp.icr.io/cp/ibm-workload-automation-console:10.2.9.00.20261204
 
 
 ### From IBM Fix Central

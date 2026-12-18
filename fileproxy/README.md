@@ -45,7 +45,7 @@ You can access the Workload Automation FileProxy container image from the Entitl
 	
  The image is as follows:
 
-* cp.icr.io/cp/ibm-workload-automation-fileproxy:10.2.9.00.20261203
+* cp.icr.io/cp/ibm-workload-automation-fileproxy:10.2.9.00.20261204
 
 ### From IBM Fix Central
 If you are accessing the images from IBM Fix Central, use the following command to upload the image to your local Docker environment:
